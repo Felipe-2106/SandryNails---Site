@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cabeçalho {
+    font-family: "Dancing Script", cursive;
+    color:#d4af37;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    background-color: black;
+    padding: 10px;
+    border-bottom: 2px solid #d4af37;
+    
+
+}
+
+.cabeçalho_numero_whatsapp {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cabeçalho_titulo {
+    display: flex;
+    align-items: center;
+    background-color: black;
+
+}
+
+.titulo_corpo {
+    background-color: black;
+    color: white;
+}
+
+.titulo_enunciado {
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    background-color: #d4af37;
+    color: black;
+
+
+}
+.titulo_corpo_começo {
+    padding: 120px;
+    align-items: center;
+    background-color:black;
+    background-image: url(imagens/fundo_flores.png);
+    color: white; 
+    gap: 25px;
+    margin-bottom: 30px;
+    font-family: "Playfair Display SC", "serif";
+
+    
+
+}
+
+.titulo_corpo_enunciado {
+    gap: 10;
+    margin-bottom: 25px;
+    font-family: "Playfair Display SC", "serif";
+}
+
+.titulo_corpo_paragrafo{
+    align-items: center;
+    margin-bottom: 15px;
+
+}
+
+.titulo_corpo_paragrafo2 {
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.titulo_corpo_botão {
+    padding: 20px 70px;
+    text-decoration: none;
+    border: 50px;
+    border-radius: 8px;
+    background-color: #d4af37;
+    color: black;
+    align-items: center;
+    font-family: "Playfair Display SC", "serif";
+   
+    
+}
+
+.logo_sandrinails {
+    width: 200px;
+    height: auto;
+    border-bottom: 10px;
+}
+
+.catalogo_serviços_corpo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+
+}
+
+.catalogo_serviços_produtos {
+    background-image: url(imagens/fundo_escuro.png  );
+
+}
+
+.catalogo_serviços_enunciado {
+    align-items: center;
+    font-size: 25px;
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #d4af37;
+    font-weight: bold;
+
+}
+
+.catalogo_serviços_1 {
+    display: flex;
+    width: 370px;
+    padding: 15px 10px;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    flex-direction: column;
+    border: 2px solid #d4af37;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px #d4af37;
+    font-family: "Playfair Display SC", "serif";
+    margin-bottom: 30px;
+}
+
+.catalogo_serviço_foto {
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #d4af37;
+    margin-bottom: 10PX;
+
+}
+
+.catalogo_foto_enunciado {
+    color: #d4af37;
+}
+
+.catalogo_foto_enunciado1 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.catalogo_foto_enunciado_fibra{
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.catalogo_paragrafo_02 {
+   margin-bottom: 1px;
+   padding: 20px;
+}
+
+.catalogo_serviço_botão {
+    padding: 8px 8px;
+    border: 2px solid white;
+    border-radius: 10px;
+    background-color:#d4af37;
+    color: black;
+    text-decoration: none;
+    margin-bottom: 5px;
+    gap: 40px;
+}
+
+.fundo_Site {
+    background-image: url(imagens/fundo_escuro.png);
+}
+
+.corpo_comparação{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.comparação_enunciado {
+    text-align: center;
+    color: #d4af37;
+}
+
+.comparação_unhas{
+    display: flex;
+    padding: 45px 15px;
+    justify-content: center;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 35px;
+
+    
+}
+
+.comparação_fotos{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 380px;
+    border: 2px solid #d4af37;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px #d4af37;
+    gap: 35px;
+}
+
+.comparação_botão{
+    padding: 8px 8px;
+    width: 20%;
+    max-width: 300px;
+    margin: 0;
+    color: black;
+    background-color: #d4af37;
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0 2px 2px #d4af37;
+    text-decoration: none;
+    font-family: "Playfair Display SC", "serif";
+    margin-bottom: 50px;
+}
+
+.tabela_valores_corpo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #2c2c2c;
+    background-image: url(imagens/fundo_floral_valores.png);
+    padding: 40px 12px;
+    color: #f5f5f5;
+}
+
+.enunciado_valores{
+    color: #d4af37;
+    margin-bottom: 20px;
+    font-size: 40px;
+    text-shadow: 0 0 4px #d4af37;
+}
+
+.tabela_valores{
+    border: 2px solid #c0c0c0;
+    border-radius: 15px;
+    width: 40%;
+    margin-bottom: 25px;
+    box-shadow: 0 0px 10px #c0c0c0;
+}
+
+.enunciado_localização {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.localização_paragrafo{
+    display: flex;
+    margin-bottom: 13px;
+}
+
+.localização_sandra {
+    padding: 20px 45px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #2e2e2e;
+    color: white;
+    font-family: "Playfair Display SC", "serif";
+}
+
+.localização{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 10px;
+    background-color: black;
+    border-radius: 25px;
+    border: 2px solid white;
+    box-shadow: 0 2px 8px #d3d3d3;
+    margin-bottom: 30px;
+
+}
+
+.rodape{
+    padding: 5px 5px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #d4af37;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.imagem_rodape {
+    width: 130px;
+    height: auto;
+}
